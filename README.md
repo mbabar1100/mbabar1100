@@ -1,13 +1,4 @@
 
-<h1 align="center"><strong>Muhammad Babar</strong></h1>
-
-<p align="center">
-  <img src="https://github.com/mbabar1100.png"
-       width="180"
-       height="180"
-       alt="Muhammad Babar"/>
-</p>
-
 <h2 align="center"><strong>PhD Student in Computer Science & Information Systems at University of Colorado Denver</strong></h2>
 <h3 align="center"><strong>Artificial Intelligence, Machine Learning & Health Data Researcher</strong></h3>
 
