@@ -1,281 +1,210 @@
 
-<h1 align="center">Muhammad Babar</h1>
+<h1 align="center"><strong>Muhammad Babar</strong></h1>
 
 <p align="center">
-  <img src="YOUR_IMAGE_URL"
+  <img src="https://github.com/mbabar1100.png"
        width="180"
        height="180"
-       style="border-radius: 50%; object-fit: cover;"
        alt="Muhammad Babar"/>
 </p>
 
-<h2 align="center">
-  PhD Student in Computer Science & Information Systems
-  <br>
-  University of Colorado Denver, USA
-</h2>
+<h2 align="center"><strong>PhD Student in Computer Science & Information Systems at University of Colorado Denver</strong></h2>
+<h3 align="center"><strong>Artificial Intelligence, Machine Learning & Health Data Researcher</strong></h3>
 
-<h3 align="center">
-  Artificial Intelligence | Machine Learning | AI for Healthcare
-</h3>
+👋 Hi, I’m Muhammad Babar  
+👀 I’m interested in AI, Machine Learning, and their applications in healthcare.  
+🌱 I’m currently learning more about advanced AI techniques and health informatics.  
+💞️ I’m looking to collaborate on healthcare-related AI projects, especially in disease prediction and management systems.  
 
-<p align="center">
-  <a href="https://mbabar1100.github.io/">Portfolio</a> |
-  <a href="https://www.linkedin.com/in/mbabar1100">LinkedIn</a> |
-  <a href="mailto:muhammad.babar@ucdenver.edu">Email</a>
-</p>
+📫 **Lets Connect**  
+- 📱 **Phone:** +1 (720) 261-2467
+- ✉️ **Email:** [muhammad.babar@ucdenver.edu](mailto:muhammad.babar@ucdenver.edu)
+- 🌐 **Portfolio:** [https://mbabar1100.github.io/](https://mbabar1100.github.io/)
+- 🔗 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mbabar1100)
 
----
-
-## 👋 About Me
-
-I am Muhammad Babar, a PhD student in Computer Science and Information Systems at the University of Colorado Denver, USA.
-
-My research focuses on Artificial Intelligence, Machine Learning, and multimodal clinical data, with applications in healthcare, computational biology, and biomedical informatics.
-
-I am particularly interested in:
-- AI for Healthcare and Clinical Decision Support
-- Multimodal Machine Learning
-- Medical Imaging and Computer Vision
-- Multi-Omics Data Integration
-- Genomic Data Imputation and Missing Data Recovery
-- Natural Language Processing and Clinical Text Mining
-- Responsible AI and AI Governance
-
-I am passionate about developing intelligent, data-driven solutions that address real-world healthcare challenges.
-
-## 📫 Let's Connect
-
-- 📧 Email: muhammad.babar@ucdenver.edu
-- 🌐 Portfolio: https://mbabar1100.github.io/
-- 🔗 LinkedIn: https://www.linkedin.com/in/mbabar1100
-- 💻 GitHub: https://github.com/mbabar1100
+😄 **Pronouns:** He/Him  
+⚡ **Fun fact:** I enjoy brewing specialty coffee, cooking, cycling, and developing AI tutorials for kids.
 
 ---
 
-## 🎓 Education
+## PROFESSIONAL SUMMARY
 
-### PhD in Computer Science and Information Systems
-**University of Colorado Denver, USA** | Fall 2025 – Present
+Seasoned AI/ML professional with 10+ years of experience developing data-driven healthcare solutions. Specializes in machine learning (TensorFlow, PyTorch) and health informatics. Led the deployment of AI-powered diagnostic tools and predictive analytics platforms. Passionate about leveraging cutting-edge AI to transform healthcare delivery.
 
-Research Focus: Artificial Intelligence and Machine Learning for Healthcare.
+## KEY COMPETENCIES
 
-### MS in Information Technology
-**National University of Sciences and Technology (NUST), Islamabad, Pakistan**
+- **AI & Machine Learning:** TensorFlow, PyTorch, Deep Learning, NLP
+- **Data Science:** Big Data, Data Mining, Predictive Analytics
+- **Health Informatics:** EHR Systems, Healthcare IT, Health Systems
 
-Thesis: A Machine Learning-Based Detection of Tuberculosis Co-Infection in HIV Patients.
+## EDUCATION
 
-Thesis Supervisor: [Professor Dr. Rafia Mumtaz](https://seecs.nust.edu.pk/faculty/rafia-mumtaz/)
+- **PhD Computer Science and Information Systems (Fall 2025 - In Progress)**, <a href="https://engineering.ucdenver.edu/computer-science-programs-graduate/computer-science-and-information-systems-phd" target="_blank">University of Colorado Denver, U.S.</a>
+  - Focus: AI and Machine Learning for Healthcare
 
-Thesis Guidance and Examinations Committee:
-- [Prof. Dr. M. Daud Abdullah Asif](https://seecs.nust.edu.pk/faculty/muhammad-daud-abdullah-asif/)
-- [Prof. Dr. M. Bilal Ali](https://seecs.nust.edu.pk/faculty/hafiz-syed-muhammad-bilal-ali/)
+- **MS Information Technology**, <a href="https://nust.edu.pk/" target="_blank">National University of Sciences and Technology (NUST), Islamabad, Pakistan</a>
+  - Thesis: "A Machine Learning-Based Detection of Tuberculosis Co-Infection in HIV Patients" <br>
+  - **Thesis Supervisor:** [Professor Dr. Rafia Mumtaz](https://seecs.nust.edu.pk/faculty/rafia-mumtaz/) <br>
+  - **Thesis Guidance and Examinations Committee:** [Prof. Dr. M. Daud Abdullah Asif](https://seecs.nust.edu.pk/faculty/muhammad-daud-abdullah-asif/), [Prof. Dr. M. Bilal Ali](https://seecs.nust.edu.pk/faculty/hafiz-syed-muhammad-bilal-ali/)
 
-### BS in Information Technology (Gold Medalist)
-**Government College University, Faisalabad, Pakistan**
+- **BS Information Technology (Gold Medalist)**, <a href="https://gcuf.edu.pk/" target="_blank">Government College University, Faisalabad, Pakistan</a>
+  - Final Year Thesis: "Early Diabetes Prediction Using Ensemble Machine Learning"<br>
+  - **Thesis Supervisor:** [Prof. Dr. Muhammad Umer Sarwar](https://profiles.gcuf.edu.pk/profile/drmuhammadumersarwar)
 
-Final-Year Research Project: Early Diabetes Prediction Using Ensemble Machine Learning.
+## INTERNATIONAL SUMMER SCHOOLS & GRADUATE CERTIFICATES
 
----
-
-## 📚 Research Publications
-
-### 🏆 Conference Papers – NeurIPS 2026
-
-**1. Policy-Aware AI Governance in Credit Decisions: Outcome Construction, Temporal Alignment, Calibration, and Thresholds**
-
-Sufian, M. A., Singh, K. U., Varadarajan, J., **Babar, M.**, Rana, A. I., Qazi, N., & Berardinelli, N. (2026).
-
-Paper presented at the Conference on Neural Information Processing Systems (NeurIPS 2026), Sydney, Australia.
-
-**2. Government AI Policy: Outcome Maturity, Calibration, and Threshold Governance in Credit Decisions**
-
-Sufian, M. A., Singh, K. U., Varadarajan, J., **Babar, M.**, Rana, A. I., Qazi, N., & Berardinelli, N. (2026).
-
-Paper presented at the Conference on Neural Information Processing Systems (NeurIPS 2026), Sydney, Australia.
-
-### 🔬 Manuscripts Submitted for Publication
-
-**3. Cross-Modal Recovery of Missing Genomic Signals: Evaluating Deep and Traditional Imputation Methods in Pan-Cancer Multi-Omics Data**
-
-**Babar, M.**, Eron, K., Avula, K., & Rachuri, S. (2026).
-
-Manuscript submitted for publication.
-
-**4. Assessing Multimodal Alignment Techniques for Improving Radiology Image Caption Retrieval**
-
-**Babar, M.** (2026).
-
-Manuscript submitted for publication.
-
-**5. Extended Clustering for Multi-Omics Graph Embeddings: Improving Subtype Discovery in TCGA using BioNeuralNet**
-
-**Babar, M.**, Rybarczyk, G., & Schmitz, K. (2026).
-
-Manuscript submitted for publication.
-
-**6. A Machine Learning-Based Early Detection of Tuberculosis (TB) Co-Infection in Human Immunodeficiency Virus (HIV) Patients**
-
-**Babar, M.**, Mumtaz, R., Asif, M. D. A., Bilal, H. S. M., Mumtaz, S., & Ul Haq, M. (2025).
-
-Manuscript submitted for publication.
-
-**7. Text Mining-Driven Risk Prediction for Acute Heart Failure in Dyspnea Patients**
-
-**Babar, M.**, Ahmed, U., Tariq, S., Raza, R., & Sufian, A. (2025).
-
-Manuscript submitted for publication.
-
-**8. 3D SegUX-Net: Multi-modal MRI Segmentation using Large Kernels**
-
-Faizan, M., Ali, S., Zia, U., & **Babar, M.** (2025).
-
-Manuscript submitted for publication.
-
-### 📖 Earlier Research Project
-
-**9. Early Diabetes Prediction Using Ensemble Machine Learning**
-
-**Babar, M.** (2012).
-
-Final-year research project, Department of Information Technology, Government College University, Faisalabad, Pakistan.
+- **Cambridge Summer School "Artificial Intelligence in Medicine"** | <a href="https://www.vanderschaar-lab.com/cambridge-ai-in-medicine-summer-school/" target="_blank">University of Cambridge, England</a> | 09-13 September 2024
+- **Oxford Machine Learning Summer School "Machine Learning for Health & Bio"** | <a href="https://www.oxfordml.school/" target="_blank">University of Oxford, England</a> | 06-14 July 2024
+- **Centre for Digital Health "Digital Health Summit 2024"** | <a href="https://cdh.stanford.edu/2024-digital-health-summit" target="_blank">Stanford University, USA</a> | 27-28 February 2024
+- **International Summer School in Information Technology** | <a href="https://www.fit.vut.cz/events/bissit/.en" target="_blank">Brno University of Technology, Czech Republic</a> | 10-25 July 2023
+- **Sensors & Artificial Intelligence Towards Sustainable Technology Design** | <a href="https://pureportal.coventry.ac.uk/en/persons/elena-gaura" target="_blank">Coventry University, England</a> | 04-09 June 2023
+- **Health Information Systems Certificate** | <a href="https://www.uio.no/studier/emner/medisin/inthealth/INTHE4105/" target="_blank">University of Oslo, Norway</a> | 01-04 June 2018
 
 ---
 
-## 🌍 International Summer Schools & Graduate Certificates
+## 📚 Publications
 
-- **University of Cambridge, England:** Artificial Intelligence in Medicine Summer School (2024).
-- **University of Oxford, England:** Machine Learning for Health & Bio Summer School (2024).
-- **Stanford University, USA:** Digital Health Summit (2024).
-- **Brno University of Technology, Czech Republic:** International Summer School in Information Technology (2023).
-- **Coventry University, England:** Sensors & Artificial Intelligence Towards Sustainable Technology Design (2023).
-- **University of Oslo, Norway:** Health Information Systems Certificate (2018).
+### Conference Papers – NeurIPS 2026
+
+- Sufian, M. A., Singh, K. U., Varadarajan, J., **Babar, M.**, Rana, A. I., Qazi, N., & Berardinelli, N. (2026).
+  *Policy-Aware AI Governance in Credit Decisions: Outcome Construction, Temporal Alignment, Calibration, and Thresholds.*
+  Paper presented at the Conference on Neural Information Processing Systems (NeurIPS 2026), Sydney, Australia.
+
+- Sufian, M. A., Singh, K. U., Varadarajan, J., **Babar, M.**, Rana, A. I., Qazi, N., & Berardinelli, N. (2026).
+  *Government AI Policy: Outcome Maturity, Calibration, and Threshold Governance in Credit Decisions.*
+  Paper presented at the Conference on Neural Information Processing Systems (NeurIPS 2026), Sydney, Australia.
+
+### Manuscripts Submitted for Publication
+
+- **Babar, M.**, Eron, K., Avula, K., & Rachuri, S. (2026).
+  *Cross-Modal Recovery of Missing Genomic Signals: Evaluating Deep and Traditional Imputation Methods in Pan-Cancer Multi-Omics Data.*
+  Manuscript submitted for publication.
+
+- **Babar, M.** (2026).
+  *Assessing Multimodal Alignment Techniques for Improving Radiology Image Caption Retrieval.*
+  Manuscript submitted for publication.
+
+- **Babar, M.**, Rybarczyk, G., & Schmitz, K. (2026).
+  *Extended Clustering for Multi-Omics Graph Embeddings: Improving Subtype Discovery in TCGA using BioNeuralNet.*
+  Manuscript submitted for publication.
+
+- **Babar, M.**, Mumtaz, R., Asif, M. D. A., Bilal, H. S. M., Mumtaz, S., & Ul Haq, M. (2025).
+  *A Machine Learning-Based Early Detection of Tuberculosis (TB) Co-Infection in Human Immunodeficiency Virus (HIV) Patients.*
+  Manuscript submitted for publication.
+
+- **Babar, M.**, Ahmed, U., Tariq, S., Raza, R., & Sufian, A. (2025).
+  *Text Mining-Driven Risk Prediction for Acute Heart Failure in Dyspnea Patients.*
+  Manuscript submitted for publication.
+
+- Faizan, M., Ali, S., Zia, U., & **Babar, M.** (2025).
+  *3D SegUX-Net: Multi-modal MRI Segmentation using Large Kernels.*
+  Manuscript submitted for publication.
+
+### Earlier Research Project
+
+- **Babar, M.** (2012).
+  *Early Diabetes Prediction Using Ensemble Machine Learning.*
+  Final-year research project, Department of Information Technology, Government College University, Faisalabad, Pakistan.
 
 ---
 
-## 🎤 International Conferences & Presentations
+## INTERNATIONAL CONFERENCES / PRESENTATIONS AS KEYNOTE SPEAKER
 
-- Digital Health Conference, University of Waterloo, Canada (2025).
-- HIMSS Global Health Conference & Exhibition, Las Vegas, USA (2025).
-- Johns Hopkins Aramco Healthcare Annual Research Symposium (2024).
-- DHIS2 Annual Symposium, Washington, D.C., USA (2024).
-- Digital Health Conference, Stanford University, USA (2024).
-- DHIS2 Annual Conference, University of Oslo, Norway (2022).
-- DHIS2 Tracker Level 2, Sri Lanka (2018).
+- **Digital Health Conference 10-11 April 2025**, <a href="https://uwaterloo.ca/digital-health/" target="_blank">University of Waterloo, Canada</a>
+- **HIMSS Global Health Conference & Exhibition** | March 3-6, 2025 | <a href="https://www.mobihealthnews.com/video/strengthening-health-information-systems-pakistan" target="_blank">HIMSS Las Vegas, NV</a>
+- **Johns Hopkins Aramco Healthcare Annual Research Symposium "AI in Healthcare"** | 24 Sept 2024 | <a href="https://www.jhah.com/en/news-events/events/jhah-annual-research-symposium" target="_blank">JH Aramco Healthcare</a>
+- **DHIS2 Annual Symposium** | 22-23 February 2024 | <a href="https://www.dhis2symposium.org/" target="_blank">BAO Systems, Washington, D.C., U.S.</a>
+- **Digital Health Conference** | 28-29 February 2024 | <a href="https://www.timeshighered-events.com/digital-health-2024" target="_blank">Center for Digital Health, Stanford University, California, USA</a>
+- **DHIS2 Annual Conference** | 20-23 June 2022 | <a href="https://dhis2.org/academy/annual-conference/" target="_blank">Health Information Systems Program (HISP), University of Oslo, Norway</a>
+- **DHIS2 Tracker Level 2** | 20-28 October 2018 | <a href="https://hispsrilanka.org/" target="_blank">Health Information Systems Program (HISP), Sri Lanka</a>
 
----
+## SELECTED KEY PROJECTS
 
-## 💼 Professional Experience
+- HIV/AIDS Prevention Management Information System - Common Management Unit, Govt. of Pakistan
+- HIV/AIDS Health Information System - National AIDS Control Programme, Govt. of Pakistan
+- DHIS2 Module for HIV, TB and Malaria Control Program - Govt. of Pakistan
+- Resource Allocation Techniques in Cloud Computing - NUST, Pakistan
+- A Machine Learning System for Retaining Patients in HIV Care - NUST, Pakistan
+
+## PROFESSIONAL EXPERIENCE
 
 ### Management Information Systems Officer
-**Ministry of Health, Government of Pakistan** | July 2017 – Present
 
-- Leading health information systems development and deployment.
-- Supporting data-driven healthcare decisions through dashboards and reports.
-- Researching biomedical informatics and healthcare technologies.
+**Ministry of Health, Government of Pakistan | July 2017 - Present**
 
-### Technical Assistant – Information Technology
-**Pakistan Science Foundation, Ministry of Science and Technology** | April 2017 – June 2017
+Leading health systems development and deployment. Supervising data-driven healthcare decisions through user-friendly dashboards and reports. Researching in biomedical informatics and developing cutting-edge technologies to address complex health data challenges.
 
-- Digitized program data and student information.
-- Assisted with database and network management.
-- Provided IT support.
+### Technical Assistant Information Technology
+
+**Pakistan Science Foundation, Ministry of Science and Technology, Government of Pakistan | April 2017 - June 2017**
+
+Digitized program data and student information for streamlined management. Assisted in the design and maintenance of networks and databases. Managed databases and provided IT support to the team.
 
 ### Information Technology Administrator
-**Cabinet Division, Government of Pakistan** | February 2016 – March 2017
 
-- Administered the e-Office suite.
-- Streamlined document workflows.
-- Provided technical support and staff training.
+**Cabinet Division, Government of Pakistan | February 2016 - March 2017**
 
-### Visiting Lecturer – Computer Science
-**Alhamd Islamic University** | June 2014 – January 2016
+Administered the e-Office suite and streamlined document workflows. Provided support and training to staff for optimized productivity and maintained e-office configurations to align with organizational needs.
 
-- Taught Information Systems, Database Management Systems, and Network Fundamentals.
-- Designed lessons, assignments, and assessments.
+### Visiting Lecturer (Computer Science)
+
+**Alhamd Islamic University | June 2014 - January 2016**
+
+Taught Information Systems, Database Management Systems, and Network Fundamentals. Designed lessons and assignments, and evaluated student progress.
 
 ### IT and Network Administrator
-**Techno Digg Pvt. Ltd., UAE** | October 2012 – May 2014
 
-- Managed healthcare network infrastructure.
-- Supported Electronic Health Records and telemedicine systems.
-- Maintained network security and HIPAA compliance.
+**Techno Digg Pvt. Ltd., UAE | October 2012 - May 2014**
 
----
+Managed healthcare network infrastructure, ensuring reliable access to Electronic Health Records (EHR) and telemedicine systems. Ensured network security and HIPAA compliance.
 
-## 🧠 Technical Skills
+## CORE PROGRAMMING SKILLS
 
-**AI & Machine Learning**
-- TensorFlow, PyTorch, Scikit-learn
-- Deep Learning, NLP, Computer Vision
-- Multimodal Machine Learning
-- Predictive Analytics
+- **AI/ML & Data Science:** TensorFlow, PyTorch, Scikit-learn, Spark, Pandas, NumPy, MLflow, Docker
+- **Cloud & Deployment:** AWS SageMaker, Azure ML, Kubernetes, FastAPI
+- **Programming & Databases:** Python, R, SQL, C++, MySQL, PostgreSQL, MongoDB
+- **Health IT & Visualization:** DHIS2, Power BI, Tableau, EHR Systems (Epic), LaTeX
+- **Tools & Collaboration:** Git, Jupyter, Overleaf
 
-**Data Science**
-- Python, R, Pandas, NumPy
-- Apache Spark, MLflow
-- Data Mining and Statistical Analysis
+## PROFESSIONAL CERTIFICATIONS/LICENSES
 
-**Cloud & Deployment**
-- AWS SageMaker
-- Azure Machine Learning
-- Kubernetes, Docker, FastAPI
+- Ethics and Governance of AI for Health - World Health Organization | 2024
+- HIV Science and Community: Progress and Challenges - International AIDS Society | 2024
+- Global Health, Climate Change, and Technology - TechChange Inc. | 2024
+- Demystifying System Maintenance in DHIS2 - BAO Systems Inc. | 2024
+- Power BI Data Analyst Associate - Microsoft | 2023
+- IBM Data Science Professional - IBM Inc. | 2023
+- Data Analyst - Data Camp, Inc. | 2022
+- Google Data Analytics Professional - Coursera Inc. | 2022
+- Health Information System (HIS) - World Health Organization | 2018
+- DHIS2 Tracker Level 2 Course - HISP Sri Lanka | 2018
+- Junior Network Certified Internet Associate - Juniper Networks | 2010
 
-**Programming & Databases**
-- Python, R, SQL, C++
-- MySQL, PostgreSQL, MongoDB
+## COUNTRIES VISITED
 
-**Healthcare & Visualization**
-- DHIS2
-- Electronic Health Records (EHR)
-- Power BI, Tableau
-- LaTeX
+- Saudi Arabia - September 2024
+- England (Oxford, Cambridge, London) - July - September 2024
+- United States of America (Washington DC, New York, New Jersey, Virginia, California) - February 2024
+- Czech Republic, Austria - July 2023
+- United Arab Emirates (UAE), Dubai - July 2024
+- Norway, Sweden, Denmark, Germany, Netherlands, Belgium, France - June 2022
+- Sri Lanka - October 2018
 
-**Tools**
-- Git, GitHub, Jupyter, Overleaf
+## HOBBIES & INTERESTS
 
----
+- Enjoying off time with family, Specialty Coffee Brewing, Cooking, Cycling, Gaming, Hiking.
+- Volunteer at community gym, helping peers to make workout plans.
+- Developing AI tutorial for early year school kids.
+- Experimenting with sensor-based plant/gardening monitoring systems.
 
-## 📜 Professional Certifications
+## GitHub Stats
 
-- Ethics and Governance of AI for Health – World Health Organization (2024).
-- HIV Science and Community: Progress and Challenges – International AIDS Society (2024).
-- Global Health, Climate Change, and Technology – TechChange Inc. (2024).
-- Demystifying System Maintenance in DHIS2 – BAO Systems (2024).
-- Power BI Data Analyst Associate – Microsoft (2023).
-- IBM Data Science Professional Certificate – IBM (2023).
-- Data Analyst – DataCamp (2022).
-- Google Data Analytics Professional Certificate – Coursera (2022).
-- Health Information System – World Health Organization (2018).
-- DHIS2 Tracker Level 2 – HISP Sri Lanka (2018).
-- Junior Network Certified Internet Associate – Juniper Networks (2010).
+- Repositories: 12
+- Projects: 5
+- Stars: 4
+- Followers: 3
+- Following: 14
 
 ---
 
-## 🚀 Selected Projects
-
-- HIV/AIDS Prevention Management Information System – Common Management Unit, Government of Pakistan.
-- HIV/AIDS Health Information System – National AIDS Control Programme, Government of Pakistan.
-- DHIS2 Module for HIV, TB and Malaria Control Program – Government of Pakistan.
-- Resource Allocation Techniques in Cloud Computing – NUST, Pakistan.
-- A Machine Learning System for Retaining Patients in HIV Care – NUST, Pakistan.
-
----
-
-## ⚡ Hobbies & Interests
-
-- Specialty Coffee Brewing ☕
-- Cooking 🍳
-- Cycling 🚴
-- Gaming 🎮
-- Hiking 🏔️
-- Developing AI tutorials for children.
-- Experimenting with sensor-based plant monitoring systems.
-
----
-
-<p align="center">
-  <strong>AI for Healthcare | Multimodal Learning | Responsible AI</strong>
-  <br><br>
-  © 2026 Muhammad Babar
-</p>
+© 2026 Muhammad Babar | AI for Healthcare
